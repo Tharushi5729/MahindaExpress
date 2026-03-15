@@ -240,24 +240,7 @@ export const getSalariesForMonth = async (req, res) => {
             }
         });
 
-        // Calculate card totals based on SAVED salary records
-//         const totalGross = salaries.reduce((acc, s) => acc + s.grossSalary, 0);
-//         const totalDeductions = salaries.reduce((acc, s) => acc + s.totalDeductions, 0);
-//         const totalNetPay = salaries.reduce((acc, s) => acc + s.netSalary, 0);
-
-//         res.status(200).json({
-//             payrollData,
-//             totals: {
-//                 totalGross: formatLKR(totalGross),
-//                 totalDeductions: formatLKR(totalDeductions),
-//                 totalNetPay: formatLKR(totalNetPay),
-//             }
-//         });
-//     } catch (error) {
-//         console.error(error);
-//         res.status(500).json({ message: 'Error fetching payroll data' });
-//     }
-// };
+        
 
 // 3. Filter the fetched salary records to include only 'Calculated' or 'Paid' statuses.
         // This ensures the dashboard totals are financially accurate.
